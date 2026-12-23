@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Log and visualise daily health metrics such as weight, steps, sleep, hydration, heart rate and blood pressure."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Health Tracker</title>
+    <script>
+      document.documentElement.dataset.theme =
+        localStorage.getItem('health-tracker:theme') ??
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
